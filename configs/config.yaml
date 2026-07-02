@@ -1,0 +1,6 @@
+project:
+  name: "air_quality_stability"
+  random_seed: 42
+
+data:
+  path: "data/air_quality.csv"
